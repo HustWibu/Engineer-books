@@ -2,7 +2,6 @@
 
 ## Folders
 
-- 📁 [Notes](Notes/)
 - 📁 [algorithm](algorithm/)
 - 📁 [architecture](architecture/)
 - 📁 [database](database/)
@@ -21,7 +20,3 @@
 - 📁 [software-engineering](software-engineering/)
 - 📁 [system-design](system-design/)
 - 📁 [testing](testing/)
-
-## Books
-
-- [Kubernetes](https://kubernetes.io/docs/)
