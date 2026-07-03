@@ -7,7 +7,6 @@
 ## Books
 
 - [Computer Networking A Top-Down Approach](https://www.amazon.com/dp/0136681557)
-- [Computer Networking A Top-Down Approach](https://www.amazon.com/dp/0136681557)
 - [Network Programmability and Automation Skills for the Next-Generation Network Engineer](https://www.amazon.com/dp/1491931256)
 - [Network Warrior](https://www.amazon.com/dp/1449387861)
 - [Networking All-in-One For Dummies](https://www.amazon.com/dp/1119689015)

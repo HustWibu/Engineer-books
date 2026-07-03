@@ -7,8 +7,7 @@
 
 ## Books
 
-- [Accelerate - Building and Scaling High Performing Technology Organisations](https://www.amazon.com/dp/1942788339)
-- [Accelerate The Science of DevOps](https://www.amazon.com/dp/1942788339)
+- [Accelerate: The Science of Lean Software and DevOps](https://www.amazon.com/dp/1942788339)
 - [Architectural Patterns Uncover essential patterns in the most indispensable realm of enterprise architecture](https://www.amazon.com/dp/1787287497)
 - [Clean Architecture](https://www.amazon.com/dp/0134494164)
 - [Designing Event Driven Systems](https://www.amazon.com/dp/1492038253)
