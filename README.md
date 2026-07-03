@@ -14,7 +14,6 @@
 - 📁 [non-tech](non-tech/)
 - 📁 [operating-system](operating-system/)
 - 📁 [problem-solving](problem-solving/)
-- 📁 [programming](programming/)
 - 📁 [security](security/)
 - 📁 [soft-skill](soft-skill/)
 - 📁 [software-engineering](software-engineering/)
